@@ -1,0 +1,8 @@
+{
+  "sepolia": {
+    "SimpleTransfer": {
+      "address": "0x4183f394a258e3F45827Fdf0bc3484e94C091121",
+      "startBlock": 9051196
+    }
+  }
+}
